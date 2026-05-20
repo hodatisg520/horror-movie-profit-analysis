@@ -99,3 +99,4 @@ The horror film industry presents a **stable and profitable investment opportuni
 
 **Nguyen Hong Dang** | MSSV: 240112  
 Data Analysis Course — Assignment 1
+# horror-movie-profit-analysis
